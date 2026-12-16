@@ -2,14 +2,14 @@
   "title": "AI 日报 2026-12-16",
   "slug": "ai-daily-2026-12-16",
   "date": "2026-12-16",
-  "isoDate": "2026-12-15T20:24:57.825Z",
+  "isoDate": "2026-12-16T12:32:35.372Z",
   "dateParts": {
     "year": 2026,
     "month": 12,
     "day": 16
   },
   "timezone": "Asia/Shanghai",
-  "heroSummary": "今天共筛出 18 条高相关动态，信息最密集的来源集中在Alibaba Cloud、36Kr、Anthropic。当前部分摘要仍是规则生成版本，但已经尽量补齐了关键事实、上线状态和投资视角。整体看，今天的主线仍是大厂平台升级、Agent 工具链演进，以及国内市场的融资和落地节奏。",
+  "heroSummary": "今天共筛出 18 条高相关动态，信息最密集的来源集中在Alibaba Cloud、InfoQ AI、Anthropic。当前部分摘要仍是规则生成版本，但已经尽量补齐了关键事实、上线状态和投资视角。整体看，今天的主线仍是大厂平台升级、Agent 工具链演进，以及国内市场的融资和落地节奏。",
   "sections": [
     {
       "name": "大公司动向",
@@ -128,30 +128,33 @@
       ]
     },
     {
-      "name": "开发者信号",
+      "name": "国内落地",
       "items": [
         {
-          "source": "Alibaba Cloud",
-          "sourceId": "alibaba-cloud",
+          "source": "ModelScope",
+          "sourceId": "modelscope",
           "region": "cn",
-          "kind": "official",
-          "title": "AgentLoop Auditing: Making Risks in Enterprise Dify Apps Visible and Traceable",
-          "url": "https://www.alibabacloud.com/blog/agentloop-auditing-making-risks-in-enterprise-dify-apps-visible-and-traceable_603874",
-          "description": "AgentLoop Auditing: Making Risks in Enterprise Dify Apps Visible and Traceable This article introduces AgentLoop's auditing features for tracing and mitigating security risks in Dify workflows. Alibaba Cloud Native Community <img src=\"https",
+          "kind": "platform",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "description": "",
           "date": "",
-          "score": 29,
-          "category": "开发者信号",
-          "detailText": "This article introduces AgentLoop&#39;s auditing features for tracing and mitigating security risks in Dify workflows.\nWhen a Dify customer service assistant can query orders and organize customer requests, business teams often want it to connect to internal knowledge bases, read historical tickets, and automatically generate handover materials. Work that originally required switching back and forth between several systems can now be completed with a single prompt.\nSimilar demands arise in other business areas: technical support wants the assistant to synthesize logs and processing records to provide troubleshooting suggestions; sales wants it to read contract documents and prepare renewal plans; operations wants to chain attachment recognition, data organization, and business system synchronization into a single workflow. The value of AI applications is gradually extending from \"answering a question\" to helping complete a task.\nDify's visual workflow orchestration makes these types of applications easier to build. Teams can connect large language models (LLMs), knowledge bases, and business interfaces, or introduce Agents, allowing the model to select tools and complete multi-step processing based on the task. As business integrations deepen, a new question emerges: when an application can read more data and call more tools, how can enterprises ensure these capabilities are consistently used in the right places?\nThis does not imply that integrating with business systems inherently poses a risk. Querying a ticket requires reading customer data, generating a quote requires understanding contract terms, and troubleshooting may require accessing internal configurations. What truly needs distinguishing is the information and operations essential for completing the current task versus the inappropriate expansion of usage scope.\nUsers only see the final answer; however, the application has already executed data retrieval, context assembly, and tool interactions. Even if the final text undergoes data masking, this does not guarantee that intermediate steps avoided unnecessary exposure to sensitive information. To determine whether data is used appropriately, the inspection scope cannot stop at the final answer.\nExternal data can also introduce another type of problem. Content from web pages, attachments, or tool responses is originally intended only as material for model analysis. However, if this content contains instructions to change the task, solicit credentials, or call other tools, the model might mistake \"reference materials\" for \"action requests.\" This is why indirect prompt injection warrants attention.\nFor teams already using Dify, execution logs and call tracing are familiar. If a node errors out, the failure point can be located; if an answer fa",
+          "score": 11,
+          "category": "国内落地",
+          "detailText": "DeepSeek-V4.1-Flash-1214 - deepseek-ai 在 ModelScope 开源的模型。",
           "translationMode": "fallback",
-          "zhTitle": "Alibaba Cloud带来AgentLoop Auditing",
-          "zhSummary": "Alibaba Cloud带来AgentLoop Auditing，重点落在企业落地与生态合作。目前已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
-          "keySignals": [
-            "上线状态：已进入产品端"
-          ],
-          "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
-          "displayTitle": "Alibaba Cloud带来AgentLoop Auditing",
-          "displaySummary": "Alibaba Cloud带来AgentLoop Auditing，重点落在企业落地与生态合作。目前已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
-        },
+          "zhTitle": "ModelScope开源模型与平台升级",
+          "zhSummary": "ModelScope开源deepseek-ai/DeepSeek-V4.1-Flash-1214，重点落在模型与平台升级。进一步看，原文关注的不只是模型分数，而是编码、推理和长任务稳定性是否已经足够支撑真实业务场景。更偏国内市场观察，适合跟踪中国平台生态、政策节奏和企业采用趋势。",
+          "keySignals": [],
+          "takeaway": "更偏国内市场观察，适合跟踪中国平台生态、政策节奏和企业采用趋势。",
+          "displayTitle": "ModelScope开源模型与平台升级",
+          "displaySummary": "ModelScope开源deepseek-ai/DeepSeek-V4.1-Flash-1214，重点落在模型与平台升级。进一步看，原文关注的不只是模型分数，而是编码、推理和长任务稳定性是否已经足够支撑真实业务场景。更偏国内市场观察，适合跟踪中国平台生态、政策节奏和企业采用趋势。"
+        }
+      ]
+    },
+    {
+      "name": "开发者信号",
+      "items": [
         {
           "source": "Alibaba Cloud",
           "sourceId": "alibaba-cloud",
@@ -197,48 +200,73 @@
           "displaySummary": "Alibaba Cloud带来AgentScope Durable Brings Super-Agent Architecture，重点落在企业落地与生态合作。目前已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
         },
         {
-          "source": "36Kr",
-          "sourceId": "36kr",
+          "source": "Alibaba Cloud",
+          "sourceId": "alibaba-cloud",
           "region": "cn",
-          "kind": "media",
-          "title": "从开源工具链、算力支持到开发者服务，魔搭如何在全球AI开源生态中找到自己的位置？",
-          "url": "https://www.36kr.com/p/4113532254570243",
-          "description": "",
+          "kind": "official",
+          "title": "Batch Inference with Qwen Models on EMR Serverless Ray",
+          "url": "https://www.alibabacloud.com/blog/batch-inference-with-qwen-models-on-emr-serverless-ray_603895",
+          "description": "Batch Inference with Qwen Models on EMR Serverless Ray This article explains deploying Qwen3.5 models on Alibaba Cloud EMR Serverless Ray using Ray Serve LLM and performing high-throughput batch inference with Ray Data’s ai_query API. Aliba",
           "date": "",
-          "score": 20,
+          "score": 23,
           "category": "开发者信号",
-          "detailText": "",
+          "detailText": "This article explains deploying Qwen3.5 models on Alibaba Cloud EMR Serverless Ray using Ray Serve LLM and performing high-throughput batch inference with Ray Data’s ai_query API.\nThis article describes how to deploy Qwen3.5 series models with Ray Serve LLM on an Alibaba Cloud EMR Serverless Ray cluster, and use the ai_query API of Ray Data to achieve high-throughput batch inference within the cluster. Other self-hosted models can be served in the same way.\nRay Serve LLM is a high-level LLM deployment API introduced by Ray. It orchestrates the following components internally:\nRequest path: HTTP → OpenAiIngress → LLMServer → (CompiledDAG) → EngineCore\nThis layered design allows the model service to scale up and down independently (via autoscaling_config ), while the Ingress layer provides automatic load balancing.\nRay Data ai_query (Batch Inference Layer)\nray.data.ai.ai_query is a declarative batch inference API provided by Ray Data:\nThe benefit of this two-layer decoupling is that the number of model service replicas and the concurrency of inference jobs can be tuned independently without affecting each other.\nImportant: Do not set num_gpus in ray_actor_options . The vLLM EngineCore inside Ray Serve LLM automatically requests GPU resources based on tensor_parallel_size . If num_gpus is also set, the two values add up, and a single-GPU cluster will fail to schedule due to insufficient resources.\nAfter the deployment succeeds, the OpenAI-compatible API is available inside the cluster at http://<head-node-ip>:8000/v1 .\nThe Qwen3.5 series supports a \"thinking mode\", where the model first outputs a reasoning chain before giving the final answer. In batch inference scenarios, disabling thinking greatly reduces token consumption and saves GPU resources while improving throughput.\nHow to pass the parameter depends on the serving backend:\nWith the combination of EMR Serverless Ray + Ray Serve LLM + Ray Data ai_query, you can complete a production-grade deployment of Qwen models in as few as 10 lines of code and achieve high-throughput batch inference through a declarative API. This solution also further validates the following values of Serverless Ray:\nWant to see how EMR powers elastic, fully managed big data analytics with Spark, StarRocks, Ray, and lakehouse-native AI? Try EMR on Alibaba Cloud to explore how you can build data lakes, real-time warehouses, and Data + AI workflows with seamless scalability.\nE-MapReduce Serverless Spark Free Trial:1000 CU*H 3 months !\nWhen LLM Calls Enter the Execution Engine: Inside StarRocks AI Function\nImage Search & Text-to-Image for E-Commerce with EMR Serverless StarRocks\nAlibaba Cloud provides big data consulting services to help enterprises leverage advanced data technology.\nAlibaba Cloud experts provide retailers wit",
           "translationMode": "fallback",
-          "zhTitle": "从开源工具链、算力支持到开发者服务，魔搭如何在全球AI开源生态中找…",
-          "zhSummary": "36Kr开源从开源工具链、算力支持到开发者服务，魔搭如何在全球AI开源生态中找到自己的位置？，重点落在算力与基础设施进展。这次变化主要覆盖支持到开发者服务，魔搭如何在全球AI开源生态中找到自己…。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "zhTitle": "Alibaba Cloud披露Batch 推理",
+          "zhSummary": "Alibaba Cloud披露新一轮融资与估值更新，重点落在融资与资本动作。这次变化主要覆盖推理能力，目前支持 API 接入。进一步看，原文核心在于融资规模、估值水平以及这笔资金会如何继续推高模型、算力和生态投入。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
           "keySignals": [
-            "能力重点：支持到开发者服务，魔搭如何在全球AI开源生态中找到自己…"
+            "上线状态：支持 API 接入",
+            "能力重点：推理能力"
           ],
           "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
-          "displayTitle": "从开源工具链、算力支持到开发者服务，魔搭如何在全球AI开源生态中找…",
-          "displaySummary": "36Kr开源从开源工具链、算力支持到开发者服务，魔搭如何在全球AI开源生态中找到自己的位置？，重点落在算力与基础设施进展。这次变化主要覆盖支持到开发者服务，魔搭如何在全球AI开源生态中找到自己…。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+          "displayTitle": "Alibaba Cloud披露Batch 推理",
+          "displaySummary": "Alibaba Cloud披露新一轮融资与估值更新，重点落在融资与资本动作。这次变化主要覆盖推理能力，目前支持 API 接入。进一步看，原文核心在于融资规模、估值水平以及这笔资金会如何继续推高模型、算力和生态投入。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
         },
         {
           "source": "InfoQ AI",
           "sourceId": "infoq-ai",
           "region": "global",
           "kind": "media",
-          "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
-          "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/",
-          "description": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance <a href=\"/p",
+          "title": "Reliable Retrieval for Production AI Systems",
+          "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals",
+          "description": "Reliable Retrieval for Production AI Systems Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic mul",
+          "date": "",
+          "score": 22,
+          "category": "开发者信号",
+          "detailText": "Lan Chu shares how Rabobank took enterprise RAG from demo to production, overcoming complex document parsing, temporal decay retrieval challenges, and building rigorous two-phase evaluation systems.\nA monthly overview of things you need to know as an architect or aspiring architect.\nFacilitating the Spread of Knowledge and Innovation in Professional Software Development\nUnlock the full InfoQ experience by logging in! Stay updated with your favorite authors and topics, engage with content, and download exclusive resources.\nIn this episode, software design expert, author, and speaker Venkat Subramaniam emphasises that while AI tools can assist with code generation, developers remain fully accountable for system reliability, correctness, and architectural integrity.\nGenerating code faster doesn't make it trustworthy. Reliability in AI-led legacy modernization requires pairing evidence-based architecture analysis and explicit standards with deterministic controls. Through a real-world ORM migration case study, this article details how AST parsers, automated test gates, circuit breakers, and file-by-file rollback loops keep AI agents predictable.\nLan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance.\nYinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state machines and idempotency - that compound career leverage and technical resilience across shifting paradigms.\nThe panelists explore how engineering teams adapt delivery architectures, pipelines, security, and governance for AI-assisted development. They share practical strategies for verifying AI-generated code, solving testing and deployment bottlenecks, maintaining human oversight, and measuring AI’s true impact on software velocity, quality, reliability, and operational cost.\nCompare team design, delivery flow, AI roles, and metrics with experienced practitioners. Online. Register Now.\nWork through your production AI decisions with senior engineers from other companies. Apply their perspectives to challenges from your own work. Online. Register Now.\nBuilding RAG pipelines or AI agents? Work through retrieval, context, evals, and reliability decisions with experienced practitioners. Online. Register Now.\nDistributed systems, decentral",
+          "translationMode": "fallback",
+          "zhTitle": "InfoQ AI推出Reliable Retrieval",
+          "zhSummary": "InfoQ AI推出Reliable Retrieval，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力，目前已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "keySignals": [
+            "上线状态：已进入产品端",
+            "能力重点：多模态能力"
+          ],
+          "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "displayTitle": "InfoQ AI推出Reliable Retrieval",
+          "displaySummary": "InfoQ AI推出Reliable Retrieval，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力，目前已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+        },
+        {
+          "source": "InfoQ AI",
+          "sourceId": "infoq-ai",
+          "region": "global",
+          "kind": "media",
+          "title": "AI First, Quality Always: Agentic SDLC Adoption Case Study",
+          "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/",
+          "description": "AI First, Quality Always: Agentic SDLC Adoption Case Study <a",
           "date": "",
           "score": 16,
           "category": "开发者信号",
-          "detailText": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy truste\nA monthly overview of things you need to know as an architect or aspiring architect.\nFacilitating the Spread of Knowledge and Innovation in Professional Software Development\nUnlock the full InfoQ experience by logging in! Stay updated with your favorite authors and topics, engage with content, and download exclusive resources.\nOrson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues to maximize cache locality and achieve predictable, high-throughput data processing.\nGenerating code faster doesn't make it trustworthy. Reliability in AI-led legacy modernization requires pairing evidence-based architecture analysis and explicit standards with deterministic controls. Through a real-world ORM migration case study, this article details how AST parsers, automated test gates, circuit breakers, and file-by-file rollback loops keep AI agents predictable.\nThis series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records.\nYinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state machines and idempotency - that compound career leverage and technical resilience across shifting paradigms.\nThe panelists explore how engineering teams adapt delivery architectures, pipelines, security, and governance for AI-assisted development. They share practical strategies for verifying AI-generated code, solving testing and deployment bottlenecks, maintaining human oversight, and measuring AI’s true impact on software velocity, quality, reliability, and operational cost.\nCompare team design, delivery flow, AI roles, and metrics with experienced practitioners. Online. Register Now.\nWork through your production AI decisions with senior engineers from other companies. Apply their perspectives to challenges from your own work. Online. Register Now.\nBuilding RAG pipelines or AI agents? Work through retrieval, context, evals, an",
+          "detailText": "Catherine Weeks explains how Red Hat integrates agentic AI into its SDLC, shifting executive focus from raw speed to quality through automated requirements, custom eval harnesses, and guardrails.\nA monthly overview of things you need to know as an architect or aspiring architect.\nFacilitating the Spread of Knowledge and Innovation in Professional Software Development\nUnlock the full InfoQ experience by logging in! Stay updated with your favorite authors and topics, engage with content, and download exclusive resources.\nIn this episode, software design expert, author, and speaker Venkat Subramaniam emphasises that while AI tools can assist with code generation, developers remain fully accountable for system reliability, correctness, and architectural integrity.\nGenerating code faster doesn't make it trustworthy. Reliability in AI-led legacy modernization requires pairing evidence-based architecture analysis and explicit standards with deterministic controls. Through a real-world ORM migration case study, this article details how AST parsers, automated test gates, circuit breakers, and file-by-file rollback loops keep AI agents predictable.\nLan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance.\nYinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state machines and idempotency - that compound career leverage and technical resilience across shifting paradigms.\nThe panelists explore how engineering teams adapt delivery architectures, pipelines, security, and governance for AI-assisted development. They share practical strategies for verifying AI-generated code, solving testing and deployment bottlenecks, maintaining human oversight, and measuring AI’s true impact on software velocity, quality, reliability, and operational cost.\nCompare team design, delivery flow, AI roles, and metrics with experienced practitioners. Online. Register Now.\nWork through your production AI decisions with senior engineers from other companies. Apply their perspectives to challenges from your own work. Online. Register Now.\nBuilding RAG pipelines or AI agents? Work through retrieval, context, evals, and reliability decisions with experienced practitioners. Online. Register Now.\nDistributed systems, decentralize",
           "translationMode": "fallback",
-          "zhTitle": "InfoQ AI披露AI Skills Registry",
-          "zhSummary": "InfoQ AI披露新一轮融资与估值更新，重点落在融资与资本动作。目前已进入产品端。进一步看，原文核心在于融资规模、估值水平以及这笔资金会如何继续推高模型、算力和生态投入。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "zhTitle": "InfoQ AI推出AI First, Quality Always",
+          "zhSummary": "InfoQ AI推出AI First, Quality Always，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力，目前已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
           "keySignals": [
-            "上线状态：已进入产品端"
+            "上线状态：已进入产品端",
+            "能力重点：多模态能力"
           ],
           "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
-          "displayTitle": "InfoQ AI披露AI Skills Registry",
-          "displaySummary": "InfoQ AI披露新一轮融资与估值更新，重点落在融资与资本动作。目前已进入产品端。进一步看，原文核心在于融资规模、估值水平以及这笔资金会如何继续推高模型、算力和生态投入。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+          "displayTitle": "InfoQ AI推出AI First, Quality Always",
+          "displaySummary": "InfoQ AI推出AI First, Quality Always，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力，目前已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
         }
       ]
     },
@@ -268,26 +296,6 @@
           "takeaway": "更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
           "displayTitle": "Anthropic公布Expanding our 合作",
           "displaySummary": "Anthropic公布Expanding our 合作，重点落在企业落地与生态合作。目前支持 API 接入，已进入产品端，披露的金额或规模为1 billion，文中出现的关键指标包括1 billion、20x。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。"
-        },
-        {
-          "source": "36Kr",
-          "sourceId": "36kr",
-          "region": "cn",
-          "kind": "media",
-          "title": "从豪威到 Marvell，5 笔大额并购：光互联成为 AI 算力必争之地",
-          "url": "https://www.36kr.com/p/4113345838716553",
-          "description": "",
-          "date": "",
-          "score": 17,
-          "category": "资本与生态",
-          "detailText": "",
-          "translationMode": "fallback",
-          "zhTitle": "从豪威到 Marvell，5 笔大额并购：光互联成为 AI 算力必…",
-          "zhSummary": "36Kr披露从豪威到 Marvell，5 笔大额并购：光互联成为 AI 算力必争之地，重点落在算力与基础设施进展。更偏资本与产业信号，适合观察估值水平、行业集中度和商业化节奏。",
-          "keySignals": [],
-          "takeaway": "更偏资本与产业信号，适合观察估值水平、行业集中度和商业化节奏。",
-          "displayTitle": "从豪威到 Marvell，5 笔大额并购：光互联成为 AI 算力必…",
-          "displaySummary": "36Kr披露从豪威到 Marvell，5 笔大额并购：光互联成为 AI 算力必争之地，重点落在算力与基础设施进展。更偏资本与产业信号，适合观察估值水平、行业集中度和商业化节奏。"
         }
       ]
     }
