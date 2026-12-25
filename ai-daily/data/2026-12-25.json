@@ -1,0 +1,384 @@
+{
+  "title": "AI 日报 2026-12-25",
+  "slug": "ai-daily-2026-12-25",
+  "date": "2026-12-25",
+  "isoDate": "2026-12-25T07:44:47.837Z",
+  "dateParts": {
+    "year": 2026,
+    "month": 12,
+    "day": 25
+  },
+  "timezone": "Asia/Shanghai",
+  "heroSummary": "今天共筛出 18 条高相关动态，信息最密集的来源集中在Alibaba Cloud、36Kr、InfoQ AI。当前部分摘要仍是规则生成版本，但已经尽量补齐了关键事实、上线状态和投资视角。整体看，今天的主线仍是大厂平台升级、Agent 工具链演进，以及国内市场的融资和落地节奏。",
+  "sections": [
+    {
+      "name": "大公司动向",
+      "items": [
+        {
+          "source": "Anthropic",
+          "sourceId": "anthropic",
+          "region": "global",
+          "kind": "official",
+          "title": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "大公司动向",
+          "detailText": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nToday we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nClaude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.\nThe new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude’s capabilities grow.\nWe publish Claude’s constitution under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone for any purpose without asking for permission.\nThe project of understanding how to shape the character and behavior of AI models in desirable ways is still at an early stage. We aim to stay open to changes in our approach, both large and small, and to follow relevant evidence and arguments where they lead.\nOne change we’ve made in v2 is to shorten the document significantly to make it clearer and easier to engage with. Where we have removed material, this doesn’t necessarily reflect a change in our views or in how we want Claude to behave.\nWe’ve also added a new section on how Claude should approach autonomous work in collaboration with many other AI agents, including work on the development of AI models. Autonomous, multi-agent collaboration is becoming central to Claude’s work, and it’s also an especially high-stakes setting for misalignment, so we wanted to be clear about the norms Claude should follow.\nThe v2 constitution also includes a section called “Context on Anthropic’s views,” which offers a more detailed discussion of some of the views and stances that inform Anthropic’s approach to creating Claude, including:\nCreating and training AIs raises many hard questions that aren’t Anthropic’s to settle—for example, questions about the moral status of AIs, and how they should be treated. As our CEO, Dario Amodei, has said , humans should remain the ones making political and governance decisions through democratic institutions. Different people and societies may well reach different answers. But we have to make o",
+          "translationMode": "fallback",
+          "zhTitle": "Anthropic披露Agent 能力升级",
+          "zhSummary": "Anthropic披露Agent 能力升级，重点落在Agent 能力升级。这次变化主要覆盖训练能力，目前已进入产品端。进一步看，原文把重点放在带宽、算力和推理成本改善上，说明基础设施效率仍是大厂争夺 AI 红利的关键。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "keySignals": [
+            "上线状态：已进入产品端",
+            "能力重点：训练能力"
+          ],
+          "takeaway": "更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "displayTitle": "Anthropic披露Agent 能力升级",
+          "displaySummary": "Anthropic披露Agent 能力升级，重点落在Agent 能力升级。这次变化主要覆盖训练能力，目前已进入产品端。进一步看，原文把重点放在带宽、算力和推理成本改善上，说明基础设施效率仍是大厂争夺 AI 红利的关键。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。"
+        },
+        {
+          "source": "Anthropic",
+          "sourceId": "anthropic",
+          "region": "global",
+          "kind": "official",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "大公司动向",
+          "detailText": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.\nWe’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\nClaude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.\nClaude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai , bringing near-frontier intelligence to all Claude accounts.\nBoth models are rolling out in Claude Duet , our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds , a new type of artifact where Claude can easily create and refine 3D models from user instructions.\nFor the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.\nIn our automated behavioral audit, Opus 5.6 and Sonnet 5.6 matched or improved on our recent models on most measures of misaligned behavior. Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 System Card . In addition, we have updated Claude’s constitution , the document that describes our vision for the models’ behavior.\nThe table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with their predecessors and with other models in the industry:\nUnless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the system card . † RoboDojo Sim: All scores are from our own runs. See the system card for methodology and setup differences. ‡ CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off.\nUnless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the system card . † RoboDojo Sim: All scores are from our own runs. See the system card for methodology and setup differences. ‡ CVE Rediscovery: An internal",
+          "translationMode": "fallback",
+          "zhTitle": "Anthropic推出企业落地与生态合作",
+          "zhSummary": "Anthropic推出Claude Opus 5.6与Claude Sonnet 5.6，重点落在企业落地与生态合作。目前已进入产品端，文中出现的关键指标包括2x。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "keySignals": [
+            "上线状态：已进入产品端",
+            "关键指标：2x"
+          ],
+          "takeaway": "更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "displayTitle": "Anthropic推出企业落地与生态合作",
+          "displaySummary": "Anthropic推出Claude Opus 5.6与Claude Sonnet 5.6，重点落在企业落地与生态合作。目前已进入产品端，文中出现的关键指标包括2x。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。"
+        },
+        {
+          "source": "Anthropic",
+          "sourceId": "anthropic",
+          "region": "global",
+          "kind": "official",
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "大公司动向",
+          "detailText": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nThe catalog spans the tree of life. It includes conjectures about:\nWe use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.\nExperiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).\nWe’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years , a DNA-cutting enzyme in corals , and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a preprint that we’re also posting today.\nClaude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.\nWe ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.\nThe agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that pr",
+          "translationMode": "fallback",
+          "zhTitle": "Anthropic推出Claude Conjectures",
+          "zhSummary": "Anthropic推出Claude Conjectures，重点落在Agent 能力升级。目前已进入产品端，文中出现的关键指标包括100 million。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "keySignals": [
+            "上线状态：已进入产品端",
+            "关键指标：100 million"
+          ],
+          "takeaway": "更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "displayTitle": "Anthropic推出Claude Conjectures",
+          "displaySummary": "Anthropic推出Claude Conjectures，重点落在Agent 能力升级。目前已进入产品端，文中出现的关键指标包括100 million。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。"
+        },
+        {
+          "source": "Google AI",
+          "sourceId": "google-ai",
+          "region": "global",
+          "kind": "official",
+          "title": "Google Security blog",
+          "url": "https://blog.google/security/",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "大公司动向",
+          "detailText": "",
+          "translationMode": "fallback",
+          "zhTitle": "Google AI带来Google Security blog",
+          "zhSummary": "Google AI带来Google Security blog，重点落在全球 AI 产品动态。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "keySignals": [],
+          "takeaway": "更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "displayTitle": "Google AI带来Google Security blog",
+          "displaySummary": "Google AI带来Google Security blog，重点落在全球 AI 产品动态。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。"
+        },
+        {
+          "source": "Meta AI",
+          "sourceId": "meta-ai",
+          "region": "global",
+          "kind": "official",
+          "title": "Introducing Muse Spark 1.1",
+          "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "大公司动向",
+          "detailText": "Today, we’re excited to introduce Muse Spark 1.1, the latest model from Meta Superintelligence Labs and a significant upgrade from Muse Spark. Muse Spark 1.1 is a multimodal reasoning model built for agentic tasks, with major gains in tool and computer use, coding, and multimodal understanding.\nWith these improvements, Muse Spark 1.1 advances the performance-efficiency frontier. Together with this week’s launch of Muse Image , this release brings us closer to our vision of personal superintelligence: models that help you pursue your goals, create what you imagine, deepen your relationships, and take action on what you value most.\nAlong with this release, we are launching a public preview of the new Meta Model API where developers can access Muse Spark 1.1. The model is available now in \"Thinking\" mode in the Meta AI app and on meta.ai .\nFor more details about our evaluations, see our report .\nMuse Spark 1.1 delivers exceptional performance in personal agentic tasks that require planning and orchestration across a range of external apps and services. It zero-shot generalizes to new native tools, MCP servers, and custom skills.\nIt tackles complex projects significantly faster than Muse Spark, as it is trained to orchestrate multi-agent systems to optimize end-to-end latency. As the main agent, it can gather context, make a plan, and delegate execution across parallel subagents. As a subagent, it adheres to its job, understands available tools, and knows when to escalate back to the main agent.\nMuse Spark 1.1 can actively manage its context window of 1 million tokens. It remembers actions, retrieves information from much earlier work, and compacts in a way that keeps the critical steps needed for later work.\nMuse Spark 1.1 excels at computer-use workflows that unfold across multiple applications with information changing on-the-fly. It maintains context across extended sessions, adapts to evolving requirements, and navigates unfamiliar interfaces with minimal human intervention.\nRather than reasoning through every desktop step one click at a time, Muse Spark 1.1 understands when to automate and when to use the interface directly. We trained the model to write scripts when automation is faster, click when direct interaction is simpler, and generate batches of actions at each step.\nAgentic dinner party organization: In real-world applications, new context arises that changes the task. Muse Spark 1.1 notices these changes when placing the dinner order and makes necessary updates without user intervention.\nCoding performance for Muse Spark 1.1 improved substantially on real-world tasks involving large, complex codebases. It can diagnose and fix complex bugs, implement new features in enterprise-grade systems, and execute large code migrations. In use cases ",
+          "translationMode": "fallback",
+          "zhTitle": "Meta AI推出Muse Spark 1.1",
+          "zhSummary": "Meta AI推出Muse Spark 1.1，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力，目前已正式上线，开放预览，文中出现的关键指标包括1 million。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "keySignals": [
+            "上线状态：已正式上线，开放预览",
+            "能力重点：多模态能力",
+            "关键指标：1 million"
+          ],
+          "takeaway": "更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。",
+          "displayTitle": "Meta AI推出Muse Spark 1.1",
+          "displaySummary": "Meta AI推出Muse Spark 1.1，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力，目前已正式上线，开放预览，文中出现的关键指标包括1 million。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏大公司战略动作，适合持续跟踪产品节奏、生态布局和竞争重点是否出现变化。"
+        }
+      ]
+    },
+    {
+      "name": "国内落地",
+      "items": [
+        {
+          "source": "36Kr",
+          "sourceId": "36kr",
+          "region": "cn",
+          "kind": "media",
+          "title": "AI企业吨级扫书引出版界数据授权新博弈",
+          "url": "https://www.36kr.com/p/4127017269027590",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "国内落地",
+          "detailText": "",
+          "translationMode": "fallback",
+          "zhTitle": "AI企业吨级扫书引出版界数据授权新博弈",
+          "zhSummary": "36Kr带来AI企业吨级扫书引出版界数据授权新博弈，重点落在国内 AI 产业动态。更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。",
+          "keySignals": [],
+          "takeaway": "更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。",
+          "displayTitle": "AI企业吨级扫书引出版界数据授权新博弈",
+          "displaySummary": "36Kr带来AI企业吨级扫书引出版界数据授权新博弈，重点落在国内 AI 产业动态。更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。"
+        },
+        {
+          "source": "36Kr",
+          "sourceId": "36kr",
+          "region": "cn",
+          "kind": "media",
+          "title": "AI个人提效难转企业利润，可用HRI指数定位转型阶段",
+          "url": "https://www.36kr.com/p/4126916718336777",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "国内落地",
+          "detailText": "",
+          "translationMode": "fallback",
+          "zhTitle": "AI个人提效难转企业利润，可用HRI指数定位转型阶段",
+          "zhSummary": "36Kr带来AI个人提效难转企业利润，可用HRI指数定位转型阶段，重点落在国内 AI 产业动态。更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。",
+          "keySignals": [],
+          "takeaway": "更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。",
+          "displayTitle": "AI个人提效难转企业利润，可用HRI指数定位转型阶段",
+          "displaySummary": "36Kr带来AI个人提效难转企业利润，可用HRI指数定位转型阶段，重点落在国内 AI 产业动态。更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。"
+        }
+      ]
+    },
+    {
+      "name": "开发者信号",
+      "items": [
+        {
+          "source": "Alibaba Cloud",
+          "sourceId": "alibaba-cloud",
+          "region": "cn",
+          "kind": "official",
+          "title": "Let an Agent Build Your Agent: It's That Simple with AgentCore",
+          "url": "https://www.alibabacloud.com/blog/let-an-agent-build-your-agent-its-that-simple-with-agentcore_603932",
+          "description": "Let an Agent Build Your Agent: It's That Simple with AgentCore This article introduces how to use Alibaba Cloud AgentCore's AC Manage Skill to enable AI agents to automatically build and deploy other agents. Alibaba Cloud Native Community <",
+          "date": "",
+          "score": 23,
+          "category": "开发者信号",
+          "detailText": "This article introduces how to use Alibaba Cloud AgentCore&#39;s AC Manage Skill to enable AI agents to automatically build and deploy other agents.\nYou don't need to open the console to build an agent in AgentCore. Install AC Manage Skill on the agent you already use, then configure an identity with the necessary permissions, and it can manage AgentCore resources and create agents for you. That agent could be Codex running locally, a managed agent on AgentCore, or a high-code agent you have deployed yourself. Just send your request in whichever conversation you're already in.\nAnyone who has built an agent knows how fragmented the process can be. Open the console, choose a model, and fill in the configuration; for a high-code agent, you also have to write code, install dependencies, package it, and upload it. After creation, wait for deployment; after deployment, try invoking it; if the call fails, go back and investigate. None of the steps is difficult, but every one requires you to put aside what you are working on.\nThese happen to be the very steps agents do best: reading documentation, running commands, inspecting errors, making changes, and trying again. If the agent I already use can read code, edit files, and run commands, it should also be able to build an agent for me.\nOnly two things are missing: a Skill that tells it how to operate AgentCore, and an identity with the necessary permissions. Once both are configured, building an agent goes from a series of manual steps to a message.\nThere's no need to leave your current project. Install AC Manage Skill on your development machine, start a new Codex session, and tell it which CLI profile to use and which Workspace to target. Have it retrieve the Workspace name first to confirm that the account and region are correct, then send your request.\nIf you want to be more cautious, you can have it get the agent running locally first. Once I've tested it and am satisfied, I ask it to deploy the same code to the cloud. The local and cloud steps both happen in the same conversation.\nTake an existing managed agent and give it two things:\nThen send your request directly. You don't need to install anything on your local machine at any point.\n· Manage Credentials · Bind Assets to an Agent\nThis is the most interesting entry point. A high-code agent written with AgentScope and already deployed on AgentCore can create a managed agent in its own Workspace, or write a new high-code agent and deploy it there. Agents building agents—the loop closes right here.\nIt doesn't need to store long-lived keys in the application. The application uses its own execution role to obtain temporary credentials for these operations. If you want it to do more, just grant that role additional permissions; no code changes are needed.\n",
+          "translationMode": "fallback",
+          "zhTitle": "Alibaba Cloud披露融资与资本动作",
+          "zhSummary": "Alibaba Cloud披露新一轮融资与估值更新，重点落在融资与资本动作。目前已进入产品端。进一步看，原文核心在于融资规模、估值水平以及这笔资金会如何继续推高模型、算力和生态投入。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "keySignals": [
+            "上线状态：已进入产品端"
+          ],
+          "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "displayTitle": "Alibaba Cloud披露融资与资本动作",
+          "displaySummary": "Alibaba Cloud披露新一轮融资与估值更新，重点落在融资与资本动作。目前已进入产品端。进一步看，原文核心在于融资规模、估值水平以及这笔资金会如何继续推高模型、算力和生态投入。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+        },
+        {
+          "source": "Alibaba Cloud",
+          "sourceId": "alibaba-cloud",
+          "region": "cn",
+          "kind": "official",
+          "title": "Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
+          "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
+          "description": "Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents This article introduces the new troubleshooting guide in the open-source Alibaba Cloud Agent Handbook for resolving common AI agent engineering issues. Alibaba",
+          "date": "",
+          "score": 20,
+          "category": "开发者信号",
+          "detailText": "This article introduces the new troubleshooting guide in the open-source Alibaba Cloud Agent Handbook for resolving common AI agent engineering issues.\nA living resource you can consult as you debug.\nAt the end of September, we open-sourced the Alibaba Cloud Agent Handbook , a white paper covering the full agent lifecycle: architecture, development, runtime, governance, and optimization.\nGitHub repository: https://github.com/aliyun/ai-agent-handbook\nIn the three months since the release, we've heard from developers that the handbook's structured overview of enterprise agents has helped them deepen their understanding and build a shared vocabulary across their organizations.\nFigure 1. What’s new after three months of open source? (September 22–December 24, 2026)\nWe've been adding lessons from real deployments and updating existing material. But in a field that moves this quickly, that's not enough. We can do more to give developers reusable engineering resources, hands-on exercises, and reasons to return to the project as their needs evolve.\nDevelopers often come to the handbook with specific questions:\nThat's why we built this troubleshooting guide. We draw on issues from open-source agent projects around the world, developer discussions, publicly documented enterprise deployments, and incident postmortems. We distill recurring problems into entries with minimal reproductions, root-cause analyses, common pitfalls, fixes, code examples, verification steps, and checklists.\nFigure 2. The troubleshooting guide, with 51 questions.\nThe interface lets you filter by project or source and sort by question number. Common sources include GitHub, the Alibaba Cloud Developer Community, ModelScope, Juejin, and V2EX. The table columns are ID, engineering question, and sources.\nCategories: Tasks and Tool Calls; Long-Running Tasks and Recovery; Knowledge Bases and Retrieval; Context and Memory; Multi-Agent Collaboration; Security and Permissions; Observability and Diagnostics; Streaming and Multimodal; Cost and Model Routing; Evaluation and Regression Testing; Skills and Self-Improvement; Deployment and Release.\nStart by checking whether the last call changed the task state.\nIf you have enough information to answer, stop and answer. If you still need input, ask for it. Continue only when you have a new lead. The parent task owns the total step budget.\nA procurement assistant needs to find two invoices that still need to be reconciled. The first page returns invoice A and a next-page cursor, p2. The second page returns A and p2 again. The third call uses exactly the same arguments. Each time, the model says, “Let's check one more page.” If each subworkflow gets three attempts but the parent workflow keeps restarting it, the per-workflow limit won't stop the loop.\nReco",
+          "translationMode": "fallback",
+          "zhTitle": "Alibaba Cloud公布Agent Handbook",
+          "zhSummary": "Alibaba Cloud公布Agent Handbook，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "keySignals": [
+            "能力重点：多模态能力"
+          ],
+          "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "displayTitle": "Alibaba Cloud公布Agent Handbook",
+          "displaySummary": "Alibaba Cloud公布Agent Handbook，重点落在企业落地与生态合作。这次变化主要覆盖多模态能力。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+        },
+        {
+          "source": "36Kr",
+          "sourceId": "36kr",
+          "region": "cn",
+          "kind": "media",
+          "title": "Agent没有退场，只是变成了企业和个人工作流程中的基础能力。",
+          "url": "https://www.36kr.com/p/4126520917091072",
+          "description": "",
+          "date": "",
+          "score": 17,
+          "category": "开发者信号",
+          "detailText": "",
+          "translationMode": "fallback",
+          "zhTitle": "Agent没有退场，只是变成了企业和个人工作流程中的基础能力。",
+          "zhSummary": "36Kr带来Agent没有退场，只是变成了企业和个人工作流程中的基础能力。，重点落在Agent 能力升级。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "keySignals": [],
+          "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "displayTitle": "Agent没有退场，只是变成了企业和个人工作流程中的基础能力。",
+          "displaySummary": "36Kr带来Agent没有退场，只是变成了企业和个人工作流程中的基础能力。，重点落在Agent 能力升级。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+        },
+        {
+          "source": "InfoQ AI",
+          "sourceId": "infoq-ai",
+          "region": "global",
+          "kind": "media",
+          "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+          "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/",
+          "description": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance <a href=\"/p",
+          "date": "",
+          "score": 16,
+          "category": "开发者信号",
+          "detailText": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy truste\nA monthly overview of things you need to know as an architect or aspiring architect.\nFacilitating the Spread of Knowledge and Innovation in Professional Software Development\nUnlock the full InfoQ experience by logging in! Stay updated with your favorite authors and topics, engage with content, and download exclusive resources.\nEthan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans. Moving beyond basic scope lines, he breaks down the mechanics of referencing, covariance, contravariance, and invariance across structs and function pointers. Learn how higher-ranked trait bounds (for<’a>) and DeserializeOwned enable safe, high-performance systems and robust API contracts.\nInfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless and event sourcing were dropped from the graph.\nAs software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks.\nIn this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast interviews reveals about why technical people struggle to communicate, the communication maturity model from individual contributor to CTO, and practical tips for clear, relevant, and actionable presentations.\nViktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls, managing multi-component lifecycles, and scaling distribution using the Transparency Exchange API.\nCompare team design, delivery flow, AI roles, and metrics with experienced practitioners. Online. Register Now.\nWork through your production AI decisions with senior engineers from other companies. Apply their perspectives to challenges from your own work. Online. Register Now.\nBuilding RAG pipelines or AI agents? Work through retrieval, context, evals, and reliability d",
+          "translationMode": "fallback",
+          "zhTitle": "InfoQ AI推出AI Skills Registry",
+          "zhSummary": "InfoQ AI推出AI Skills Registry，重点落在Agent 能力升级。目前支持 API 接入，已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "keySignals": [
+            "上线状态：支持 API 接入，已进入产品端"
+          ],
+          "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "displayTitle": "InfoQ AI推出AI Skills Registry",
+          "displaySummary": "InfoQ AI推出AI Skills Registry，重点落在Agent 能力升级。目前支持 API 接入，已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+        },
+        {
+          "source": "Meta AI",
+          "sourceId": "meta-ai",
+          "region": "global",
+          "kind": "official",
+          "title": "AI agents explained",
+          "url": "https://ai.meta.com/muse/what-are-ai-agents/",
+          "description": "",
+          "date": "",
+          "score": 14,
+          "category": "开发者信号",
+          "detailText": "AI agents explained: A beginner-friendly guide to what AI agents are, how they work, their key types, benefits, and real-world use cases.\nThe distinction between AI agents and the bots or assistants you may already use is important. AI agents represent a shift from tools that respond to tools that execute on your behalf, while you stay in control of the outcome.\nThis guide breaks down what AI agents are, how they work under a user’s direction and oversight, and why they’re shaping the next wave of everyday AI use .\nIf you’re looking for an AI agent definition, here’s the simplest version: An AI agent is an artificial intelligence system designed to process goals, plan steps, and execute actions across tools on a user&#x27;s behalf.\nUnlike traditional chatbots that respond to one prompt at a time , AI agents can keep tasks moving across multiple steps without requiring input at each stage. Take a prompt like “clean up my inbox.” Given permission to read and act in your email, an agent can sort what is there, pull dates and deadlines onto your calendar, surface the messages most likely to matter, and draft replies for you to review before anything sends. One instruction, several steps, and you approve what goes out.\nThat approval step is the part to hold onto. Reviewing what an agent produces before anything is finalized helps keep the outcome in your hands.\nBut, how do AI agents really work? It comes down to a few key components.\nAI agents are not limited to a single exchange. Many draw on two kinds of information: what you have said earlier in the conversation you are having, and details saved over time, like your preferences or past requests. So if you have already flagged that messages from your child’s school always matter, an agent can apply that the next time it sorts your inbox without being told again.\nOnce a goal is specified, an AI agent can break it down into smaller steps: sequencing tasks, comparing options against defined criteria, and selecting a next action without requiring input at each step. This capacity to process tasks in stages and select actions is what distinguishes AI agents from more rigid automation tools.\nThe AI agent systems that users are likely to interact with are typically composed of sub-agents, so that the AI agent system can work on different parts of a goal at the same time, or even different goals at the same time.\nAI agents connect to external tools and systems through application programming interfaces (APIs), so their output is not limited to text. Through these connections, the system can update data, organize information, add a calendar item derived from an email, or trigger automation across different workflows.\nBehind the scenes, it all runs in a continuous loop: the agent receives input, processes it, per",
+          "translationMode": "fallback",
+          "zhTitle": "Meta AI推出AI agents explained",
+          "zhSummary": "Meta AI推出AI agents explained，重点落在Agent 能力升级。目前支持 API 接入，已进入产品端。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "keySignals": [
+            "上线状态：支持 API 接入，已进入产品端"
+          ],
+          "takeaway": "更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。",
+          "displayTitle": "Meta AI推出AI agents explained",
+          "displaySummary": "Meta AI推出AI agents explained，重点落在Agent 能力升级。目前支持 API 接入，已进入产品端。进一步看，原文突出的是让模型从单次回答走向长流程执行，工具联动和托管能力比单点模型分数更重要。更偏开发者与工程落地信号，值得关注接入门槛、托管能力和平台抽象层有没有继续下沉。"
+        }
+      ]
+    },
+    {
+      "name": "资本与生态",
+      "items": [
+        {
+          "source": "Alibaba Cloud",
+          "sourceId": "alibaba-cloud",
+          "region": "cn",
+          "kind": "official",
+          "title": "How Alibaba Cloud AI Gateway Is Evolving: From Connecting Models to Governing Enterprise AI Calls",
+          "url": "https://www.alibabacloud.com/blog/how-alibaba-cloud-ai-gateway-is-evolving-from-connecting-models-to-governing-enterprise-ai-calls_603927",
+          "description": "How Alibaba Cloud AI Gateway Is Evolving: From Connecting Models to Governing Enterprise AI Calls This article introduces Alibaba Cloud AI Gateway's evolution into a unified platform for governing enterprise AI model and tool calls. Alibaba",
+          "date": "",
+          "score": 23,
+          "category": "资本与生态",
+          "detailText": "This article introduces Alibaba Cloud AI Gateway&#39;s evolution into a unified platform for governing enterprise AI model and tool calls.\nConnecting to a large AI model can start with a single API call. But once AI becomes part of day-to-day business, the question quickly goes beyond whether you can call the model at all.\nEngineering teams need coding assistants, customer support teams need automated question answering, and business systems are starting to integrate AI agents. Different applications use different models, and a single task may trigger several inference and tool calls in succession. As the number of models grows and calls become more frequent, the integration, authentication, fault tolerance, and cost management logic scattered across applications becomes harder to maintain.\nHow many applications need to change when you replace a model? When several teams share an endpoint, how do you allocate permissions and quotas? After routing and failover, which backend actually handled the request, and how much did it consume?\nEnterprises need more than access to additional models. They need to manage and control the use of models and tools and keep improving how they're used.\nThat's the focus of the new Alibaba Cloud AI Gateway: moving from connecting models to governing enterprise AI calls.\nEnterprises rarely rely on a single model for long. Different tasks have different requirements for quality, speed, and cost, while model versions, providers, and service sources continue to change.\nIf every application is tied directly to a specific model and provider API, upgrading a model takes more than changing its name. It may also require adapting protocols, managing credentials, shifting traffic, and setting up a fallback. As the number of applications grows, teams repeat the same integration work, and model selection starts to complicate application releases.\nEnterprises want to centralize model procurement and integration without giving every team the same permissions or putting them all on a single unrestricted quota.\nWho can use expensive models? Which applications can call particular tools? How do you distinguish development and testing usage from production usage? Controlling access to an API alone can no longer answer these questions. Permissions need to be set at the model and tool level, and usage needs to be attributed to individual callers.\nA single AI request may go through model selection, retries, and failover. Whether the API call succeeded is only part of the picture. Which model ultimately handled the request, how many failovers occurred, and how many tokens were consumed all affect the user experience and cost.\nWithout this information, enterprises struggle to tell what slowed down a request, who incurred the usage, or whether a ro",
+          "translationMode": "fallback",
+          "zhTitle": "Alibaba Cloud推出企业落地与生态合作",
+          "zhSummary": "Alibaba Cloud推出How Alibaba Cloud AI Gateway Is Evolving，重点落在企业落地与生态合作。这次变化主要覆盖推理能力，目前支持 API 接入，已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。",
+          "keySignals": [
+            "上线状态：支持 API 接入，已进入产品端",
+            "能力重点：推理能力"
+          ],
+          "takeaway": "更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。",
+          "displayTitle": "Alibaba Cloud推出企业落地与生态合作",
+          "displaySummary": "Alibaba Cloud推出How Alibaba Cloud AI Gateway Is Evolving，重点落在企业落地与生态合作。这次变化主要覆盖推理能力，目前支持 API 接入，已进入产品端。进一步看，原文强调重点已从概念验证转向生产环境部署，合作伙伴认证、交付能力和客户筛选正在成为新门槛。更偏企业落地信号，适合判断真实需求是否持续扩张，以及哪些场景开始进入付费阶段。"
+        }
+      ]
+    }
+  ],
+  "sourceStatus": [
+    {
+      "source": "OpenAI Developers",
+      "url": "https://developers.openai.com/rss.xml",
+      "count": 16,
+      "ok": true
+    },
+    {
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news",
+      "count": 20,
+      "ok": true
+    },
+    {
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/",
+      "count": 5,
+      "ok": true
+    },
+    {
+      "source": "Meta AI",
+      "url": "https://ai.meta.com/blog/",
+      "count": 8,
+      "ok": true
+    },
+    {
+      "source": "Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/blog/",
+      "count": 20,
+      "ok": true
+    },
+    {
+      "source": "ModelScope",
+      "url": "https://modelscope.cn/home",
+      "count": 6,
+      "ok": true
+    },
+    {
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.com/artificial_intelligence/",
+      "count": 20,
+      "ok": true
+    },
+    {
+      "source": "InfoQ 中文",
+      "url": "https://www.infoq.cn/topic/AI",
+      "count": 0,
+      "ok": true
+    },
+    {
+      "source": "36Kr",
+      "url": "https://www.36kr.com/information/AI",
+      "count": 20,
+      "ok": true
+    }
+  ],
+  "stats": {
+    "totalSources": 9,
+    "successfulSources": 9,
+    "curatedItems": 18,
+    "domesticItems": 6,
+    "officialItems": 12,
+    "aiEnhancedItems": 0
+  },
+  "pagePath": "/ai-daily/2026/12/25/"
+}
